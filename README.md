@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,7 +11,10 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-04**|**NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks**|Sunkalp Chandra et.al.|[2612.06896v1](http://arxiv.org/abs/2612.06896v1)|**[link](http://arxiv.org/abs/2612.06896v1)**|
 |**2026-12-03**|**SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design**|Wangcheng Tao et.al.|[2612.05516v1](http://arxiv.org/abs/2612.05516v1)|**[link](http://arxiv.org/abs/2612.05516v1)**|
+|**2026-12-03**|**Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics**|Graeme Damberger et.al.|[2612.06517v1](http://arxiv.org/abs/2612.06517v1)|**[link](http://arxiv.org/abs/2612.06517v1)**|
+|**2026-12-03**|**Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions**|Glenn Grant Richards et.al.|[2612.06446v1](http://arxiv.org/abs/2612.06446v1)|**[link](http://arxiv.org/abs/2612.06446v1)**|
 |**2026-12-02**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et.al.|[2611.30041v2](http://arxiv.org/abs/2611.30041v2)|**[link](http://arxiv.org/abs/2611.30041v2)**|
 |**2026-12-02**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v1](http://arxiv.org/abs/2612.04296v1)|**[link](http://arxiv.org/abs/2612.04296v1)**|
 |**2026-12-02**|**Neuromorphic Integrated Sensing, Communication, and Computation: Sensing-Aware Polarity Coding of Spike-Based Waveforms for Split Inference**|Yaya Etiabi et.al.|[2612.03346v1](http://arxiv.org/abs/2612.03346v1)|**[link](http://arxiv.org/abs/2612.03346v1)**|
@@ -3601,5 +3604,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261207>back to top</a>)</p>
 
