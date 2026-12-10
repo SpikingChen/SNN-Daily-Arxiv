@@ -1,4 +1,4 @@
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,15 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-09**|**Spiking World Models with Persistent Dendritic Neurons**|Mingquan Liu et.al.|[2612.08109v2](http://arxiv.org/abs/2612.08109v2)|**[link](http://arxiv.org/abs/2612.08109v2)**|
+|**2026-12-09**|**MSGAT: Multi-Head Spiking Graph Attention with Similarity-Space Fusion for Image-Text Retrieval**|Xintao Zong et.al.|[2610.11526v2](http://arxiv.org/abs/2610.11526v2)|**[link](http://arxiv.org/abs/2610.11526v2)**|
+|**2026-12-09**|**Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis**|Dafydd Owen-Newns et.al.|[2612.15185v1](http://arxiv.org/abs/2612.15185v1)|**[link](http://arxiv.org/abs/2612.15185v1)**|
+|**2026-12-09**|**SHARP: Sparse Hardware for Accurate Recurrent Processing**|Riccardo Revalor et.al.|[2612.15178v1](http://arxiv.org/abs/2612.15178v1)|**[link](http://arxiv.org/abs/2612.15178v1)**|
+|**2026-12-09**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et.al.|[2612.15153v1](http://arxiv.org/abs/2612.15153v1)|**[link](http://arxiv.org/abs/2612.15153v1)**|
+|**2026-12-09**|**A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware**|Tim Auberer et.al.|[2612.14934v1](http://arxiv.org/abs/2612.14934v1)|**[link](http://arxiv.org/abs/2612.14934v1)**|
+|**2026-12-09**|**Federated Learning with Locally Learned Spiking Neural Networks**|Mohammadnavid Ghader et.al.|[2612.14881v1](http://arxiv.org/abs/2612.14881v1)|**[link](http://arxiv.org/abs/2612.14881v1)**|
+|**2026-12-09**|**Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention**|Jianshu Zhang et.al.|[2612.14713v1](http://arxiv.org/abs/2612.14713v1)|**[link](http://arxiv.org/abs/2612.14713v1)**|
+|**2026-12-09**|**TRIM: Targeted Refinement of In-Service Mappings for Neuromorphic Processors**|Xinyi Wang et.al.|[2612.14652v1](http://arxiv.org/abs/2612.14652v1)|**[link](http://arxiv.org/abs/2612.14652v1)**|
 |**2026-12-08**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et.al.|[2611.00104v2](http://arxiv.org/abs/2611.00104v2)|**[link](http://arxiv.org/abs/2611.00104v2)**|
 |**2026-12-08**|**Spiking Neural Networks for Energy-Efficient Object Detection in Forward-Looking Sonar Imagery**|Gwenevere Frank et.al.|[2608.22072v2](http://arxiv.org/abs/2608.22072v2)|**[link](http://arxiv.org/abs/2608.22072v2)**|
 |**2026-12-08**|**Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients**|Lennart P. L. Landsmeer et.al.|[2612.13289v1](http://arxiv.org/abs/2612.13289v1)|**[link](http://arxiv.org/abs/2612.13289v1)**|
@@ -55,7 +64,6 @@
 |**2026-11-24**|**Neuromorphic architectures as numerical solvers for computational neuroscience**|Jakob Jordan et.al.|[2608.28387v2](http://arxiv.org/abs/2608.28387v2)|**[link](http://arxiv.org/abs/2608.28387v2)**|
 |**2026-11-23**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et.al.|[2611.30277v1](http://arxiv.org/abs/2611.30277v1)|**[link](http://arxiv.org/abs/2611.30277v1)**|
 |**2026-11-23**|**The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins**|Mauricio Muñoz Arias et.al.|[2611.31644v1](http://arxiv.org/abs/2611.31644v1)|**[link](http://arxiv.org/abs/2611.31644v1)**|
-|**2026-11-23**|**Spiking World Models with Persistent Dendritic Neurons**|Mingquan Liu et.al.|[2612.08109v1](http://arxiv.org/abs/2612.08109v1)|**[link](http://arxiv.org/abs/2612.08109v1)**|
 |**2026-11-20**|**Opto-Electronic Hybrid Reinforcement Learning Based on MZI for Robotic Manipulator Control**|Mengting Yu et.al.|[2611.27129v1](http://arxiv.org/abs/2611.27129v1)|**[link](http://arxiv.org/abs/2611.27129v1)**|
 |**2026-11-20**|**Acceleration of Sparse and Irregular Workloads through Energy-Efficient Stream Extensions**|Paul Scheffler et.al.|[2611.26939v1](http://arxiv.org/abs/2611.26939v1)|**[link](http://arxiv.org/abs/2611.26939v1)**|
 |**2026-11-20**|**Softmax-Free Attention in Spiking Transformers as Zero-Temperature Two-Level Systems: Applications to XAI**|Roberto C. Sotero et.al.|[2610.15968v2](http://arxiv.org/abs/2610.15968v2)|**[link](http://arxiv.org/abs/2610.15968v2)**|
@@ -139,7 +147,6 @@
 |**2026-10-09**|**A Multi-Agent LLM System for Automated Tuning of Specialized Neural Network Models**|Ivan Moloshnikov et.al.|[2610.13663v1](http://arxiv.org/abs/2610.13663v1)|**[link](http://arxiv.org/abs/2610.13663v1)**|
 |**2026-10-09**|**The Value of Spike Timing: A Leakage-Resistant Benchmark of SNN Design Choices for Network Intrusion Detection**|Raj Patel et.al.|[2606.01442v3](http://arxiv.org/abs/2606.01442v3)|**[link](http://arxiv.org/abs/2606.01442v3)**|
 |**2026-10-08**|**SDPAD: A Fully Spike-Driven Pipeline for End-to-End Autonomous Driving**|Chengjun Zhang et.al.|[2610.11583v1](http://arxiv.org/abs/2610.11583v1)|**[link](http://arxiv.org/abs/2610.11583v1)**|
-|**2026-10-08**|**MSGAT: Multi-Head Spiking Graph Attention with Similarity-Space Fusion for Image-Text Retrieval**|Xintao Zong et.al.|[2610.11526v1](http://arxiv.org/abs/2610.11526v1)|**[link](http://arxiv.org/abs/2610.11526v1)**|
 |**2026-10-07**|**EM-SNN: Efficiently Modulated Spiking Neural Network for Remote Sensing Image Dehazing**|Jie Shao et.al.|[2610.09275v1](http://arxiv.org/abs/2610.09275v1)|**[link](http://arxiv.org/abs/2610.09275v1)**|
 |**2026-10-06**|**Common-Mode Errors Limit Low-Timestep Deep Spiking Q-Networks**|Zijie Xu et.al.|[2610.07808v1](http://arxiv.org/abs/2610.07808v1)|**[link](http://arxiv.org/abs/2610.07808v1)**|
 |**2026-10-06**|**SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts**|Xiaoli Liu et.al.|[2610.01418v2](http://arxiv.org/abs/2610.01418v2)|**[link](http://arxiv.org/abs/2610.01418v2)**|
@@ -3614,5 +3621,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261210>back to top</a>)</p>
 
