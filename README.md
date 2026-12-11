@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,8 +11,10 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-10**|**MSGAT: Multi-Head Spiking Graph Attention with Similarity-Space Fusion for Image-Text Retrieval**|Xintao Zong et.al.|[2610.11526v3](http://arxiv.org/abs/2610.11526v3)|**[link](http://arxiv.org/abs/2610.11526v3)**|
+|**2026-12-10**|**Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection**|Rahul Pemmaraju et.al.|[2612.17247v1](http://arxiv.org/abs/2612.17247v1)|**[link](http://arxiv.org/abs/2612.17247v1)**|
+|**2026-12-10**|**No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion**|Sihang Guo et.al.|[2612.16361v1](http://arxiv.org/abs/2612.16361v1)|**[link](http://arxiv.org/abs/2612.16361v1)**|
 |**2026-12-09**|**Spiking World Models with Persistent Dendritic Neurons**|Mingquan Liu et.al.|[2612.08109v2](http://arxiv.org/abs/2612.08109v2)|**[link](http://arxiv.org/abs/2612.08109v2)**|
-|**2026-12-09**|**MSGAT: Multi-Head Spiking Graph Attention with Similarity-Space Fusion for Image-Text Retrieval**|Xintao Zong et.al.|[2610.11526v2](http://arxiv.org/abs/2610.11526v2)|**[link](http://arxiv.org/abs/2610.11526v2)**|
 |**2026-12-09**|**Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis**|Dafydd Owen-Newns et.al.|[2612.15185v1](http://arxiv.org/abs/2612.15185v1)|**[link](http://arxiv.org/abs/2612.15185v1)**|
 |**2026-12-09**|**SHARP: Sparse Hardware for Accurate Recurrent Processing**|Riccardo Revalor et.al.|[2612.15178v1](http://arxiv.org/abs/2612.15178v1)|**[link](http://arxiv.org/abs/2612.15178v1)**|
 |**2026-12-09**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et.al.|[2612.15153v1](http://arxiv.org/abs/2612.15153v1)|**[link](http://arxiv.org/abs/2612.15153v1)**|
@@ -3621,5 +3623,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261211>back to top</a>)</p>
 
