@@ -1,4 +1,4 @@
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,14 +11,19 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-14**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et.al.|[2612.21597v1](http://arxiv.org/abs/2612.21597v1)|**[link](http://arxiv.org/abs/2612.21597v1)**|
+|**2026-12-14**|**Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices**|Sebastian Fieldhouse et.al.|[2612.21544v1](http://arxiv.org/abs/2612.21544v1)|**[link](http://arxiv.org/abs/2612.21544v1)**|
+|**2026-12-12**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et.al.|[2612.15153v2](http://arxiv.org/abs/2612.15153v2)|**[link](http://arxiv.org/abs/2612.15153v2)**|
+|**2026-12-12**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v2](http://arxiv.org/abs/2612.04296v2)|**[link](http://arxiv.org/abs/2612.04296v2)**|
 |**2026-12-11**|**Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference**|Yongqi Ding et.al.|[2612.18185v1](http://arxiv.org/abs/2612.18185v1)|**[link](http://arxiv.org/abs/2612.18185v1)**|
+|**2026-12-11**|**Single-Device Physical Reservoir Computing for Physiological Sensing and Neuromorphic Hardware Monitoring**|Nithil Harris Manimaran et.al.|[2612.19392v1](http://arxiv.org/abs/2612.19392v1)|**[link](http://arxiv.org/abs/2612.19392v1)**|
+|**2026-12-11**|**Spike-driven Drifting Model for Image Generation**|Wenjie Wei et.al.|[2612.19206v1](http://arxiv.org/abs/2612.19206v1)|**[link](http://arxiv.org/abs/2612.19206v1)**|
 |**2026-12-10**|**MSGAT: Multi-Head Spiking Graph Attention with Similarity-Space Fusion for Image-Text Retrieval**|Xintao Zong et.al.|[2610.11526v3](http://arxiv.org/abs/2610.11526v3)|**[link](http://arxiv.org/abs/2610.11526v3)**|
 |**2026-12-10**|**Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection**|Rahul Pemmaraju et.al.|[2612.17247v1](http://arxiv.org/abs/2612.17247v1)|**[link](http://arxiv.org/abs/2612.17247v1)**|
 |**2026-12-10**|**No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion**|Sihang Guo et.al.|[2612.16361v1](http://arxiv.org/abs/2612.16361v1)|**[link](http://arxiv.org/abs/2612.16361v1)**|
 |**2026-12-09**|**Spiking World Models with Persistent Dendritic Neurons**|Mingquan Liu et.al.|[2612.08109v2](http://arxiv.org/abs/2612.08109v2)|**[link](http://arxiv.org/abs/2612.08109v2)**|
 |**2026-12-09**|**Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis**|Dafydd Owen-Newns et.al.|[2612.15185v1](http://arxiv.org/abs/2612.15185v1)|**[link](http://arxiv.org/abs/2612.15185v1)**|
 |**2026-12-09**|**SHARP: Sparse Hardware for Accurate Recurrent Processing**|Riccardo Revalor et.al.|[2612.15178v1](http://arxiv.org/abs/2612.15178v1)|**[link](http://arxiv.org/abs/2612.15178v1)**|
-|**2026-12-09**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et.al.|[2612.15153v1](http://arxiv.org/abs/2612.15153v1)|**[link](http://arxiv.org/abs/2612.15153v1)**|
 |**2026-12-09**|**A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware**|Tim Auberer et.al.|[2612.14934v1](http://arxiv.org/abs/2612.14934v1)|**[link](http://arxiv.org/abs/2612.14934v1)**|
 |**2026-12-09**|**Federated Learning with Locally Learned Spiking Neural Networks**|Mohammadnavid Ghader et.al.|[2612.14881v1](http://arxiv.org/abs/2612.14881v1)|**[link](http://arxiv.org/abs/2612.14881v1)**|
 |**2026-12-09**|**Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention**|Jianshu Zhang et.al.|[2612.14713v1](http://arxiv.org/abs/2612.14713v1)|**[link](http://arxiv.org/abs/2612.14713v1)**|
@@ -37,7 +42,6 @@
 |**2026-12-03**|**Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics**|Graeme Damberger et.al.|[2612.06517v1](http://arxiv.org/abs/2612.06517v1)|**[link](http://arxiv.org/abs/2612.06517v1)**|
 |**2026-12-03**|**Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions**|Glenn Grant Richards et.al.|[2612.06446v1](http://arxiv.org/abs/2612.06446v1)|**[link](http://arxiv.org/abs/2612.06446v1)**|
 |**2026-12-02**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et.al.|[2611.30041v2](http://arxiv.org/abs/2611.30041v2)|**[link](http://arxiv.org/abs/2611.30041v2)**|
-|**2026-12-02**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v1](http://arxiv.org/abs/2612.04296v1)|**[link](http://arxiv.org/abs/2612.04296v1)**|
 |**2026-12-02**|**Neuromorphic Integrated Sensing, Communication, and Computation: Sensing-Aware Polarity Coding of Spike-Based Waveforms for Split Inference**|Yaya Etiabi et.al.|[2612.03346v1](http://arxiv.org/abs/2612.03346v1)|**[link](http://arxiv.org/abs/2612.03346v1)**|
 |**2026-12-01**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et.al.|[2611.34381v2](http://arxiv.org/abs/2611.34381v2)|**[link](http://arxiv.org/abs/2611.34381v2)**|
 |**2026-12-01**|**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**|Xiubo Liang et.al.|[2612.01648v1](http://arxiv.org/abs/2612.01648v1)|**[link](http://arxiv.org/abs/2612.01648v1)**|
@@ -3624,5 +3628,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
 
