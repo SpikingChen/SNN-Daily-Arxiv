@@ -1,4 +1,4 @@
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,8 +11,11 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-15**|**Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales**|Ribka Tiruneh et.al.|[2612.25084v1](http://arxiv.org/abs/2612.25084v1)|**[link](http://arxiv.org/abs/2612.25084v1)**|
+|**2026-12-15**|**ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation**|Haihang Xia et.al.|[2612.24685v1](http://arxiv.org/abs/2612.24685v1)|**[link](http://arxiv.org/abs/2612.24685v1)**|
 |**2026-12-14**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et.al.|[2612.21597v1](http://arxiv.org/abs/2612.21597v1)|**[link](http://arxiv.org/abs/2612.21597v1)**|
 |**2026-12-14**|**Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices**|Sebastian Fieldhouse et.al.|[2612.21544v1](http://arxiv.org/abs/2612.21544v1)|**[link](http://arxiv.org/abs/2612.21544v1)**|
+|**2026-12-14**|**Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding**|Aleksandra Wisniewska et.al.|[2612.23091v1](http://arxiv.org/abs/2612.23091v1)|**[link](http://arxiv.org/abs/2612.23091v1)**|
 |**2026-12-12**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et.al.|[2612.15153v2](http://arxiv.org/abs/2612.15153v2)|**[link](http://arxiv.org/abs/2612.15153v2)**|
 |**2026-12-12**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v2](http://arxiv.org/abs/2612.04296v2)|**[link](http://arxiv.org/abs/2612.04296v2)**|
 |**2026-12-11**|**Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference**|Yongqi Ding et.al.|[2612.18185v1](http://arxiv.org/abs/2612.18185v1)|**[link](http://arxiv.org/abs/2612.18185v1)**|
@@ -3628,5 +3631,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
 
