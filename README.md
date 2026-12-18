@@ -1,4 +1,4 @@
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 
 <details>
   <summary>Table of Contents</summary>
@@ -13,6 +13,7 @@
 |---|---|---|---|
 |**2026-12-15**|**Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales**|Ribka Tiruneh et.al.|[2612.25084v1](http://arxiv.org/abs/2612.25084v1)|**[link](http://arxiv.org/abs/2612.25084v1)**|
 |**2026-12-15**|**ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation**|Haihang Xia et.al.|[2612.24685v1](http://arxiv.org/abs/2612.24685v1)|**[link](http://arxiv.org/abs/2612.24685v1)**|
+|**2026-12-15**|**Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability**|Andreas Massey et.al.|[2612.25274v1](http://arxiv.org/abs/2612.25274v1)|**[link](http://arxiv.org/abs/2612.25274v1)**|
 |**2026-12-14**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et.al.|[2612.21597v1](http://arxiv.org/abs/2612.21597v1)|**[link](http://arxiv.org/abs/2612.21597v1)**|
 |**2026-12-14**|**Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices**|Sebastian Fieldhouse et.al.|[2612.21544v1](http://arxiv.org/abs/2612.21544v1)|**[link](http://arxiv.org/abs/2612.21544v1)**|
 |**2026-12-14**|**Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding**|Aleksandra Wisniewska et.al.|[2612.23091v1](http://arxiv.org/abs/2612.23091v1)|**[link](http://arxiv.org/abs/2612.23091v1)**|
@@ -3631,5 +3632,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261218>back to top</a>)</p>
 
