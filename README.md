@@ -1,4 +1,4 @@
-## Updated on 2026.12.18
+## Updated on 2026.12.19
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,11 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-17**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et.al.|[2611.30041v3](http://arxiv.org/abs/2611.30041v3)|**[link](http://arxiv.org/abs/2611.30041v3)**|
+|**2026-12-17**|**EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference**|Fatemeh Shirinzadeh et.al.|[2612.08117v2](http://arxiv.org/abs/2612.08117v2)|**[link](http://arxiv.org/abs/2612.08117v2)**|
+|**2026-12-17**|**SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision**|Yusen Qiu et.al.|[2612.28671v1](http://arxiv.org/abs/2612.28671v1)|**[link](http://arxiv.org/abs/2612.28671v1)**|
+|**2026-12-17**|**Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning**|Zinan Liu et.al.|[2612.28168v1](http://arxiv.org/abs/2612.28168v1)|**[link](http://arxiv.org/abs/2612.28168v1)**|
+|**2026-12-16**|**An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity**|Qixuan Li et.al.|[2612.27665v1](http://arxiv.org/abs/2612.27665v1)|**[link](http://arxiv.org/abs/2612.27665v1)**|
 |**2026-12-15**|**Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales**|Ribka Tiruneh et.al.|[2612.25084v1](http://arxiv.org/abs/2612.25084v1)|**[link](http://arxiv.org/abs/2612.25084v1)**|
 |**2026-12-15**|**ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation**|Haihang Xia et.al.|[2612.24685v1](http://arxiv.org/abs/2612.24685v1)|**[link](http://arxiv.org/abs/2612.24685v1)**|
 |**2026-12-15**|**Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability**|Andreas Massey et.al.|[2612.25274v1](http://arxiv.org/abs/2612.25274v1)|**[link](http://arxiv.org/abs/2612.25274v1)**|
@@ -45,7 +50,6 @@
 |**2026-12-03**|**SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design**|Wangcheng Tao et.al.|[2612.05516v1](http://arxiv.org/abs/2612.05516v1)|**[link](http://arxiv.org/abs/2612.05516v1)**|
 |**2026-12-03**|**Fully Spiking Model Predictive Control: Solving Constrained QPs with Primal-Dual Neural Dynamics**|Graeme Damberger et.al.|[2612.06517v1](http://arxiv.org/abs/2612.06517v1)|**[link](http://arxiv.org/abs/2612.06517v1)**|
 |**2026-12-03**|**Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions**|Glenn Grant Richards et.al.|[2612.06446v1](http://arxiv.org/abs/2612.06446v1)|**[link](http://arxiv.org/abs/2612.06446v1)**|
-|**2026-12-02**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et.al.|[2611.30041v2](http://arxiv.org/abs/2611.30041v2)|**[link](http://arxiv.org/abs/2611.30041v2)**|
 |**2026-12-02**|**Neuromorphic Integrated Sensing, Communication, and Computation: Sensing-Aware Polarity Coding of Spike-Based Waveforms for Split Inference**|Yaya Etiabi et.al.|[2612.03346v1](http://arxiv.org/abs/2612.03346v1)|**[link](http://arxiv.org/abs/2612.03346v1)**|
 |**2026-12-01**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et.al.|[2611.34381v2](http://arxiv.org/abs/2611.34381v2)|**[link](http://arxiv.org/abs/2611.34381v2)**|
 |**2026-12-01**|**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**|Xiubo Liang et.al.|[2612.01648v1](http://arxiv.org/abs/2612.01648v1)|**[link](http://arxiv.org/abs/2612.01648v1)**|
@@ -66,7 +70,6 @@
 |**2026-11-28**|**SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule**|Lorenzo Capuano et.al.|[2611.38823v1](http://arxiv.org/abs/2611.38823v1)|**[link](http://arxiv.org/abs/2611.38823v1)**|
 |**2026-11-27**|**Towards an Expressivity-Normalized Energy-Demand Comparison of ANNs, RNNs, and SNNs**|Miriam Kranzlmüller et.al.|[2608.29869v2](http://arxiv.org/abs/2608.29869v2)|**[link](http://arxiv.org/abs/2608.29869v2)**|
 |**2026-11-27**|**Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles**|Catherine Rodriquez et.al.|[2611.37661v1](http://arxiv.org/abs/2611.37661v1)|**[link](http://arxiv.org/abs/2611.37661v1)**|
-|**2026-11-27**|**EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference**|Fatemeh Shirinzadeh et.al.|[2612.08117v1](http://arxiv.org/abs/2612.08117v1)|**[link](http://arxiv.org/abs/2612.08117v1)**|
 |**2026-11-25**|**Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks**|Dimitrios Sekertzis et.al.|[2611.32288v2](http://arxiv.org/abs/2611.32288v2)|**[link](http://arxiv.org/abs/2611.32288v2)**|
 |**2026-11-25**|**Hardware-Aware Model Inversion in Memristive Spiking Neural Networks**|Pablo Sorrentino et.al.|[2610.39688v3](http://arxiv.org/abs/2610.39688v3)|**[link](http://arxiv.org/abs/2610.39688v3)**|
 |**2026-11-25**|**Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine Map Scans**|Dekun Yang et.al.|[2612.11799v1](http://arxiv.org/abs/2612.11799v1)|**[link](http://arxiv.org/abs/2612.11799v1)**|
@@ -3632,5 +3635,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261218>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261219>back to top</a>)</p>
 
