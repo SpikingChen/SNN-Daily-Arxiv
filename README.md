@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 
 <details>
   <summary>Table of Contents</summary>
@@ -15,6 +15,7 @@
 |**2026-12-17**|**EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference**|Fatemeh Shirinzadeh et.al.|[2612.08117v2](http://arxiv.org/abs/2612.08117v2)|**[link](http://arxiv.org/abs/2612.08117v2)**|
 |**2026-12-17**|**SpikeRWKV: Efficient Spatiotemporal Representation Learning with Receptance Weighted Key-Value Modeling for Spiking Vision**|Yusen Qiu et.al.|[2612.28671v1](http://arxiv.org/abs/2612.28671v1)|**[link](http://arxiv.org/abs/2612.28671v1)**|
 |**2026-12-17**|**Spike-guided Distillation Enables Energy-Efficient Multimodal Reasoning**|Zinan Liu et.al.|[2612.28168v1](http://arxiv.org/abs/2612.28168v1)|**[link](http://arxiv.org/abs/2612.28168v1)**|
+|**2026-12-17**|**Thresholds, Not Normalization: A Homeostatic Spiking Layer at Parity Without the Overhead**|Doo Seok Jeong et.al.|[2612.29758v1](http://arxiv.org/abs/2612.29758v1)|**[link](http://arxiv.org/abs/2612.29758v1)**|
 |**2026-12-16**|**An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity**|Qixuan Li et.al.|[2612.27665v1](http://arxiv.org/abs/2612.27665v1)|**[link](http://arxiv.org/abs/2612.27665v1)**|
 |**2026-12-15**|**Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales**|Ribka Tiruneh et.al.|[2612.25084v1](http://arxiv.org/abs/2612.25084v1)|**[link](http://arxiv.org/abs/2612.25084v1)**|
 |**2026-12-15**|**ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation**|Haihang Xia et.al.|[2612.24685v1](http://arxiv.org/abs/2612.24685v1)|**[link](http://arxiv.org/abs/2612.24685v1)**|
@@ -3635,5 +3636,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261222>back to top</a>)</p>
 
