@@ -1,4 +1,4 @@
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,8 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-24**|**SICAF: Time-Varying Focus Bottleneck for Self-Supervised Event-Based Optical Flow with Spiking Neural Network**|Shuangming Yang et.al.|[2610.29158v2](http://arxiv.org/abs/2610.29158v2)|**[link](http://arxiv.org/abs/2610.29158v2)**|
+|**2026-12-24**|**NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges**|Aris Karampelas Timotijevic et.al.|[2612.40393v1](http://arxiv.org/abs/2612.40393v1)|**[link](http://arxiv.org/abs/2612.40393v1)**|
 |**2026-12-23**|**Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding**|Yuchen Yuan et.al.|[2612.40014v1](http://arxiv.org/abs/2612.40014v1)|**[link](http://arxiv.org/abs/2612.40014v1)**|
 |**2026-12-23**|**CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition**|Kamal Sai Malla et.al.|[2612.39210v1](http://arxiv.org/abs/2612.39210v1)|**[link](http://arxiv.org/abs/2612.39210v1)**|
 |**2026-12-22**|**SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts**|Xiaoli Liu et.al.|[2610.01418v4](http://arxiv.org/abs/2610.01418v4)|**[link](http://arxiv.org/abs/2610.01418v4)**|
@@ -136,7 +138,6 @@
 |**2026-10-23**|**PAFS: Perturbation-Aware Firing Scaffolds for Robust Event-Based SNNs**|Ning Liu et.al.|[2610.32409v1](http://arxiv.org/abs/2610.32409v1)|**[link](http://arxiv.org/abs/2610.32409v1)**|
 |**2026-10-23**|**A Resource-Efficient and Precision-Scalable FPGA Accelerator for Spiking Neural Networks Using Minifloat Arithmetic**|Ali Mehrabi et.al.|[2610.32052v1](http://arxiv.org/abs/2610.32052v1)|**[link](http://arxiv.org/abs/2610.32052v1)**|
 |**2026-10-22**|**Bio-Inspired Auditory Processing: Coupling Parallel Resonate-and-Fire Dynamics with Ternary Recurrent Networks for Speech Recognition**|Pavlos Poulos et.al.|[2610.29720v2](http://arxiv.org/abs/2610.29720v2)|**[link](http://arxiv.org/abs/2610.29720v2)**|
-|**2026-10-21**|**SICAF: Time-Varying Focus Bottleneck for Self-Supervised Event-Based Optical Flow with Spiking Neural Network**|Shuangming Yang et.al.|[2610.29158v1](http://arxiv.org/abs/2610.29158v1)|**[link](http://arxiv.org/abs/2610.29158v1)**|
 |**2026-10-21**|**Spike-Aware Gradient-Based Mixed-Precision Quantization of Spiking Neural Networks for Vision Applications**|Rajshekhar Rakshit et.al.|[2610.30339v1](http://arxiv.org/abs/2610.30339v1)|**[link](http://arxiv.org/abs/2610.30339v1)**|
 |**2026-10-20**|**Model- and Layer-Level Closed-Loop Forecasting with SSM-Based Spiking Neural Networks**|Erik Stolt et.al.|[2610.28495v1](http://arxiv.org/abs/2610.28495v1)|**[link](http://arxiv.org/abs/2610.28495v1)**|
 |**2026-10-20**|**Robust Representation Learning for Spiking Neural Networks based on Conditional Information Bottleneck**|Yuli Zha et.al.|[2610.28110v1](http://arxiv.org/abs/2610.28110v1)|**[link](http://arxiv.org/abs/2610.28110v1)**|
@@ -3640,5 +3641,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261226>back to top</a>)</p>
 
