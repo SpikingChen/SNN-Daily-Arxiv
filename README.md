@@ -1,4 +1,4 @@
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,11 +11,15 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-29**|**Scalable photonic neural processing on networking chiplets**|Mitsumasa Nakajima et.al.|[2612.45924v1](http://arxiv.org/abs/2612.45924v1)|**[link](http://arxiv.org/abs/2612.45924v1)**|
+|**2026-12-28**|**SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts**|Xiaoli Liu et.al.|[2610.01418v5](http://arxiv.org/abs/2610.01418v5)|**[link](http://arxiv.org/abs/2610.01418v5)**|
+|**2026-12-28**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et.al.|[2612.21597v2](http://arxiv.org/abs/2612.21597v2)|**[link](http://arxiv.org/abs/2612.21597v2)**|
+|**2026-12-28**|**Can Large Language Models Directly Construct Neural Robot Policies?**|Qian Ye et.al.|[2612.45610v1](http://arxiv.org/abs/2612.45610v1)|**[link](http://arxiv.org/abs/2612.45610v1)**|
+|**2026-12-28**|**Breaking the Loop: A Cross-Layer Security Evaluation of Spiking UAV Autonomy**|Jamal Uddin Tanvin et.al.|[2612.44496v1](http://arxiv.org/abs/2612.44496v1)|**[link](http://arxiv.org/abs/2612.44496v1)**|
 |**2026-12-24**|**SICAF: Time-Varying Focus Bottleneck for Self-Supervised Event-Based Optical Flow with Spiking Neural Network**|Shuangming Yang et.al.|[2610.29158v2](http://arxiv.org/abs/2610.29158v2)|**[link](http://arxiv.org/abs/2610.29158v2)**|
 |**2026-12-24**|**NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges**|Aris Karampelas Timotijevic et.al.|[2612.40393v1](http://arxiv.org/abs/2612.40393v1)|**[link](http://arxiv.org/abs/2612.40393v1)**|
 |**2026-12-23**|**Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding**|Yuchen Yuan et.al.|[2612.40014v1](http://arxiv.org/abs/2612.40014v1)|**[link](http://arxiv.org/abs/2612.40014v1)**|
 |**2026-12-23**|**CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition**|Kamal Sai Malla et.al.|[2612.39210v1](http://arxiv.org/abs/2612.39210v1)|**[link](http://arxiv.org/abs/2612.39210v1)**|
-|**2026-12-22**|**SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts**|Xiaoli Liu et.al.|[2610.01418v4](http://arxiv.org/abs/2610.01418v4)|**[link](http://arxiv.org/abs/2610.01418v4)**|
 |**2026-12-22**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et.al.|[2611.30277v2](http://arxiv.org/abs/2611.30277v2)|**[link](http://arxiv.org/abs/2611.30277v2)**|
 |**2026-12-22**|**Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment**|Si Yong Lee et.al.|[2612.36394v1](http://arxiv.org/abs/2612.36394v1)|**[link](http://arxiv.org/abs/2612.36394v1)**|
 |**2026-12-21**|**Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection**|Rahul Pemmaraju et.al.|[2612.17247v2](http://arxiv.org/abs/2612.17247v2)|**[link](http://arxiv.org/abs/2612.17247v2)**|
@@ -29,7 +33,6 @@
 |**2026-12-15**|**Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales**|Ribka Tiruneh et.al.|[2612.25084v1](http://arxiv.org/abs/2612.25084v1)|**[link](http://arxiv.org/abs/2612.25084v1)**|
 |**2026-12-15**|**ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation**|Haihang Xia et.al.|[2612.24685v1](http://arxiv.org/abs/2612.24685v1)|**[link](http://arxiv.org/abs/2612.24685v1)**|
 |**2026-12-15**|**Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability**|Andreas Massey et.al.|[2612.25274v1](http://arxiv.org/abs/2612.25274v1)|**[link](http://arxiv.org/abs/2612.25274v1)**|
-|**2026-12-14**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et.al.|[2612.21597v1](http://arxiv.org/abs/2612.21597v1)|**[link](http://arxiv.org/abs/2612.21597v1)**|
 |**2026-12-14**|**Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices**|Sebastian Fieldhouse et.al.|[2612.21544v1](http://arxiv.org/abs/2612.21544v1)|**[link](http://arxiv.org/abs/2612.21544v1)**|
 |**2026-12-14**|**Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding**|Aleksandra Wisniewska et.al.|[2612.23091v1](http://arxiv.org/abs/2612.23091v1)|**[link](http://arxiv.org/abs/2612.23091v1)**|
 |**2026-12-12**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et.al.|[2612.15153v2](http://arxiv.org/abs/2612.15153v2)|**[link](http://arxiv.org/abs/2612.15153v2)**|
@@ -3641,5 +3644,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
