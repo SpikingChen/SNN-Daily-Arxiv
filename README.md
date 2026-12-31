@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 
 <details>
   <summary>Table of Contents</summary>
@@ -12,6 +12,7 @@
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
 |**2026-12-29**|**Scalable photonic neural processing on networking chiplets**|Mitsumasa Nakajima et.al.|[2612.45924v1](http://arxiv.org/abs/2612.45924v1)|**[link](http://arxiv.org/abs/2612.45924v1)**|
+|**2026-12-29**|**An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding**|Wei Wei et.al.|[2612.46501v1](http://arxiv.org/abs/2612.46501v1)|**[link](http://arxiv.org/abs/2612.46501v1)**|
 |**2026-12-28**|**SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts**|Xiaoli Liu et.al.|[2610.01418v5](http://arxiv.org/abs/2610.01418v5)|**[link](http://arxiv.org/abs/2610.01418v5)**|
 |**2026-12-28**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et.al.|[2612.21597v2](http://arxiv.org/abs/2612.21597v2)|**[link](http://arxiv.org/abs/2612.21597v2)**|
 |**2026-12-28**|**Can Large Language Models Directly Construct Neural Robot Policies?**|Qian Ye et.al.|[2612.45610v1](http://arxiv.org/abs/2612.45610v1)|**[link](http://arxiv.org/abs/2612.45610v1)**|
@@ -3644,5 +3645,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261231>back to top</a>)</p>
 
