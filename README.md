@@ -1,4 +1,4 @@
-## Updated on 2027.01.01
+## Updated on 2027.01.02
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,8 @@
 
 |Publish Date|Title|Authors|PDF|
 |---|---|---|---|
+|**2026-12-31**|**AQSpike: Efficient FPGA Hardware Generation for Spiking Neural Networks**|Chang Sun et.al.|[2612.50180v1](http://arxiv.org/abs/2612.50180v1)|**[link](http://arxiv.org/abs/2612.50180v1)**|
+|**2026-12-31**|**P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction**|Shuai Wang et.al.|[2612.50174v1](http://arxiv.org/abs/2612.50174v1)|**[link](http://arxiv.org/abs/2612.50174v1)**|
 |**2026-12-30**|**Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning**|Viet Dung Nguyen et.al.|[2612.49355v1](http://arxiv.org/abs/2612.49355v1)|**[link](http://arxiv.org/abs/2612.49355v1)**|
 |**2026-12-30**|**Fully asynchronous simulation of sparse spiking networks**|Leo Nguyen et.al.|[2612.48624v1](http://arxiv.org/abs/2612.48624v1)|**[link](http://arxiv.org/abs/2612.48624v1)**|
 |**2026-12-30**|**Cross-Modal Mixture for Knowledge Transfer in Spiking Neural Networks**|Sikai Jin et.al.|[2612.47881v1](http://arxiv.org/abs/2612.47881v1)|**[link](http://arxiv.org/abs/2612.47881v1)**|
@@ -3648,5 +3650,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align=right>(<a href=#Updated-on-20270101>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20270102>back to top</a>)</p>
 
